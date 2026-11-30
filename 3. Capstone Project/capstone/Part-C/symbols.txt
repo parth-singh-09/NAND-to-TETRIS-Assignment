@@ -1,0 +1,7 @@
+START = 0
+DRAW = 8
+UPDATE = 10
+color = 16
+screenAddr = 17
+LOOP = 18
+rows = 18
